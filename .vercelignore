@@ -1,0 +1,11 @@
+requirements.txt
+backend/
+app.py
+build.sh
+Dockerfile
+render.yaml
+database.sqlite
+*.onnx
+uploads/
+generated_reports/
+training_scripts/
